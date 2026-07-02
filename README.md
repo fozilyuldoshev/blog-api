@@ -89,9 +89,7 @@ The API will be available at: `http://127.0.0.1:8000/api`
 
 The complete API documentation is integrated directly into the application. You can explore all endpoints, request parameters, and response formats here:
 
-🔗 **[View API Documentation](https://blog.yuldoshew.uz/)**
-
-or view your localhost: `http://127.0.0.1:8000`
+View your localhost: `http://127.0.0.1:8000`
 
 ---
 
