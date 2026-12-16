@@ -104,7 +104,6 @@ View your localhost: `http://127.0.0.1:8000`
 
 ## 👨‍💻 Developed By
 
-**Fozilbek Yuldoshev**
+**Fozil Yuldoshev**
 
-* GitHub: [@yuldoshewuz](https://github.com/yuldoshewuz)
-* Portfolio: [yuldoshew.uz](https://yuldoshew.uz)
+* GitHub: [@fozilyuldoshev](https://github.com/fozilyuldoshev)
