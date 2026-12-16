@@ -22,7 +22,7 @@ Follow these steps to set up the project locally:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yuldoshewuz/blog-api.git
+git clone https://github.com/fozilyuldoshev/blog-api.git
 cd blog-api
 
 ```
